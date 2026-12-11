@@ -1,0 +1,22 @@
+{
+  "inventory_expansion.pause_button": "Inventory Expansion",
+  "inventory_expansion.screen.title": "Inventory Expansion",
+  "inventory_expansion.screen.hint": "Choose how much of the backpack the wheel covers",
+  "inventory_expansion.screen.pages": "Pages",
+  "inventory_expansion.screen.base": "Base row",
+  "inventory_expansion.screen.wrap": "Wrap scrolling",
+  "inventory_expansion.screen.label": "Page label",
+  "inventory_expansion.screen.labelx": "Label X offset",
+  "inventory_expansion.screen.labely": "Label Y offset",
+  "inventory_expansion.screen.lift": "Hotbar lift",
+  "inventory_expansion.screen.reset": "Reset",
+  "inventory_expansion.screen.done": "Done",
+  "inventory_expansion.screen.studio": "Made with SHITP",
+  "inventory_expansion.screen.window": "Wheel covers rows %s - %s · %s slots",
+  "inventory_expansion.value.on": "ON",
+  "inventory_expansion.value.off": "OFF",
+  "inventory_expansion.page.overlay": "Page %s / %s",
+  "inventory_expansion.command.players_only": "This command has to be run by a player.",
+  "inventory_expansion.command.status": "Page %s of %s · rows %s - %s · %s slots · wrap %s",
+  "inventory_expansion.command.done": "Inventory Expansion updated."
+}

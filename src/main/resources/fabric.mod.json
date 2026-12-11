@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "inventory_expansion",
+  "version": "1.0.0",
+  "name": "Inventory Expansion",
+  "description": "Scrollable hotbar pages. Press ESC to choose how much of your backpack answers to the wheel: one page of nine slots, or all four rows, thirty-six slots. Default is vanilla. Made by SHITP STUDIO. Official website: https://network.shit.pub/mod/Inventory-Expansion/ Licence: SHITP STUDIO Licence 1.0 — https://www.shit.pub/studio/license/1.0/ Made with SHITP — https://www.shit.pub/studio/",
+  "authors": [
+    "SHITP STUDIO",
+    "creaddinscart"
+  ],
+  "contact": {
+    "homepage": "https://network.shit.pub/mod/Inventory-Expansion/",
+    "sources": "https://network.shit.pub/mod/Inventory-Expansion/",
+    "issues": "mail@shit.pub"
+  },
+  "license": "SHITP STUDIO Licence 1.0 (https://www.shit.pub/studio/license/1.0/)",
+  "icon": "assets/inventory_expansion/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "pub.shit.studio.inventoryexpansion.InventoryExpansion"
+    ],
+    "client": [
+      "pub.shit.studio.inventoryexpansion.client.InventoryExpansionClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "inventory_expansion.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": ">=0.160.7+26.3",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  }
+}

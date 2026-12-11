@@ -1,0 +1,11 @@
+src/main/java/pub/shit/studio/inventoryexpansion/ExpansionCommand.java
+src/main/java/pub/shit/studio/inventoryexpansion/ExpansionPayloads.java
+src/main/java/pub/shit/studio/inventoryexpansion/ExpansionService.java
+src/main/java/pub/shit/studio/inventoryexpansion/ExpansionSettings.java
+src/main/java/pub/shit/studio/inventoryexpansion/InventoryExpansion.java
+src/main/java/pub/shit/studio/inventoryexpansion/client/ClientView.java
+src/main/java/pub/shit/studio/inventoryexpansion/client/ExpansionScreen.java
+src/main/java/pub/shit/studio/inventoryexpansion/client/HudMixin.java
+src/main/java/pub/shit/studio/inventoryexpansion/client/InventoryExpansionClient.java
+src/main/java/pub/shit/studio/inventoryexpansion/client/MouseHandlerMixin.java
+src/main/java/pub/shit/studio/inventoryexpansion/client/PauseScreenMixin.java
